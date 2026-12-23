@@ -6,5 +6,6 @@
 
 - `index.html`：學習單本體，包含六講、圖解、測驗、寫作與講者介紹
 - `audio/`：導讀音檔，`L0-2` 是總覽，`L1` 到 `L6` 對應各講
+- `manifest.webmanifest`、`sw.js`、`icon-*.png`、`apple-touch-icon.png`、`favicon.png`：手機 App 的安裝設定與圖示
 
 更新時保留 `audio` 資料夾，檔名不要改。

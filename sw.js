@@ -1,5 +1,5 @@
 // 有網路時一律拿最新版；沒網路時用上次存下的學習單。音檔與影片不存，需要網路。
-const CACHE = "luo-qing-app-1", PAGE = "./";
+const CACHE = "luo-qing-app-2", PAGE = "./";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([PAGE, "manifest.webmanifest", "icon-192.png", "apple-touch-icon.png"])).then(() => self.skipWaiting()));
 });
